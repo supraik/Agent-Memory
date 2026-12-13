@@ -1,0 +1,48 @@
+[500] generated in 1s {'a': 7857936, 'b': 8481444, 'd': 1092}
+[500] ingest {'A': 0.42207109997980297, 'B': 0.5189415998756886}
+[500] reads {'A_sql_slice': {'median_ms': 5.7030998868867755, 'p95_ms': 21.85219991952181, 'n': 30, 'min_ms': 3.2323000486940145}, 'A_fetch_py': {'median_ms': 2.8695500222966075, 'p95_ms': 4.304799949750304, 'n': 30, 'min_ms': 1.954900100827217}, 'B_range': {'median_ms': 15.54125000257045, 'p95_ms': 27.069699950516224, 'n': 30, 'min_ms': 4.006699891760945}} sanity True
+[500] grep rare B_no_trgm: median 151 ms p95 188 hits 61
+[500] grep common B_no_trgm: median 739 ms p95 880 hits 2442
+[500] B trgm built 5s size 12 MiB
+[500] grep rare B_trgm: median 8 ms p95 31 hits 61
+[500] grep common B_trgm: median 508 ms p95 647 hits 2442
+[500] grep rare A_sql_split: median 98 ms p95 128 hits 61
+[500] grep rare A_fetch_python: median 373 ms p95 594 hits 61
+[500] grep common A_sql_split: median 760 ms p95 1057 hits 2442
+[500] grep common A_fetch_python: median 378 ms p95 459 hits 2442
+[500] A body trgm built 1s size 1 MiB
+[500] grep rare A_sql_body_trgm_prefilter: median 157 ms p95 219 hits 61
+[500] grep common A_sql_body_trgm_prefilter: median 468 ms p95 668 hits 2442
+[500] sanity {'read_equal': True, 'rare': {'hits': 61, 'expected_approx': 50, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}, 'common': {'hits': 2442, 'expected_approx': 2500, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}}
+[5000] generated in 21s {'a': 78573294, 'b': 85811002, 'd': 1092}
+[5000] ingest {'A': 3.7975649998988956, 'B': 3.682221399853006}
+[5000] reads {'A_sql_slice': {'median_ms': 7.872499991208315, 'p95_ms': 10.794000001624227, 'n': 30, 'min_ms': 4.216300090774894}, 'A_fetch_py': {'median_ms': 8.25420010369271, 'p95_ms': 16.280699986964464, 'n': 30, 'min_ms': 5.892499815672636}, 'B_range': {'median_ms': 5.8250000001862645, 'p95_ms': 11.439499910920858, 'n': 30, 'min_ms': 2.904199995100498}} sanity True
+[5000] grep rare B_no_trgm: median 454 ms p95 496 hits 544
+[5000] grep common B_no_trgm: median 2308 ms p95 3149 hits 24929
+[5000] B trgm built 41s size 91 MiB
+[5000] grep rare B_trgm: median 40 ms p95 49 hits 544
+[5000] grep common B_trgm: median 1700 ms p95 2258 hits 24929
+[5000] grep rare A_sql_split: median 689 ms p95 1049 hits 544
+[5000] grep rare A_fetch_python: median 384 ms p95 480 hits 544
+[5000] grep common A_sql_split: median 1968 ms p95 4026 hits 24929
+[5000] grep common A_fetch_python: median 989 ms p95 2258 hits 24929
+[5000] A body trgm built 12s size 1 MiB
+[5000] grep rare A_sql_body_trgm_prefilter: median 1635 ms p95 2309 hits 544
+[5000] grep common A_sql_body_trgm_prefilter: median 3479 ms p95 7033 hits 24929
+[5000] sanity {'read_equal': True, 'rare': {'hits': 544, 'expected_approx': 500, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}, 'common': {'hits': 24929, 'expected_approx': 25000, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}}
+[50000] generated in 175s {'a': 785333440, 'b': 867711348, 'd': 1092}
+[50000] ingest {'A': 23.177937500178814, 'B': 30.86236000014469}
+[50000] reads {'A_sql_slice': {'median_ms': 21.311999997124076, 'p95_ms': 26.00100007839501, 'n': 30, 'min_ms': 19.489899976179004}, 'A_fetch_py': {'median_ms': 100.38270009681582, 'p95_ms': 131.8926999811083, 'n': 30, 'min_ms': 71.14989985711873}, 'B_range': {'median_ms': 6.320499931462109, 'p95_ms': 9.361300151795149, 'n': 30, 'min_ms': 4.5594999101012945}} sanity True
+[50000] grep rare B_no_trgm: median 3758 ms p95 4009 hits 5090
+[50000] grep common B_no_trgm: median 9538 ms p95 13990 hits 251152
+[50000] B trgm built 163s size 822 MiB
+[50000] grep rare B_trgm: median 163 ms p95 191 hits 5090
+[50000] grep common B_trgm: median 12435 ms p95 12981 hits 251152
+[50000] grep rare A_sql_split: median 5553 ms p95 6320 hits 5090
+[50000] grep rare A_fetch_python: median 4874 ms p95 5199 hits 5090
+[50000] grep common A_sql_split: median 12088 ms p95 12497 hits 251152
+[50000] grep common A_fetch_python: median 5643 ms p95 5820 hits 251152
+[50000] A body trgm built 66s size 1 MiB
+[50000] grep rare A_sql_body_trgm_prefilter: median 11374 ms p95 12886 hits 5090
+[50000] grep common A_sql_body_trgm_prefilter: median 17650 ms p95 17997 hits 251152
+[50000] sanity {'read_equal': True, 'rare': {'hits': 5090, 'expected_approx': 5000, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}, 'common': {'hits': 251152, 'expected_approx': 250000, 'all_equal': True, 'variants': ['A_fetch_python', 'A_sql_body_trgm_prefilter', 'A_sql_split', 'B_no_trgm', 'B_trgm']}}

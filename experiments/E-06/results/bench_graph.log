@@ -1,0 +1,14 @@
+G1 100% 10000 neo 1059.97/1332.77  pg 9.95/20.58
+G1 10% 1000 neo 119.60/132.49  pg 2.09/2.59
+G1 1% 100 neo 11.71/21.46  pg 1.87/3.14
+G1 0.1% 10 neo 6.17/12.66  pg 1.45/1.87
+G1 typical (blocked branch) 3862 neo 430.93/552.00  pg 8.27/10.25
+G2 neo 7.11/19.60 pg 5.29/6.67
+G4 d3-narrow (4, 4) (1000, 1000) True up pg 3.540 neo 11.538 | down pg 4.915 neo 8.668
+G4 d3-wide (4, 4) (1000, 1000) True up pg 1.321 neo 3.523 | down pg 2.088 neo 3.973
+G4 d6-narrow (7, 7) (1000, 1000) True up pg 1.142 neo 2.978 | down pg 2.212 neo 3.906
+G4 d6-wide (7, 7) (1000, 1000) True up pg 0.939 neo 3.530 | down pg 2.133 neo 3.988
+G4 d10-narrow (11, 11) (1000, 1000) True up pg 0.800 neo 4.348 | down pg 2.549 neo 4.037
+G4 d10-wide (11, 11) (1000, 1000) True up pg 1.363 neo 3.285 | down pg 1.880 neo 3.968
+G4 d20-narrow (21, 21) (1000, 1000) True up pg 1.349 neo 3.496 | down pg 2.242 neo 10.337
+G4 d20-wide (21, 21) (1000, 1000) True up pg 2.208 neo 6.931 | down pg 2.178 neo 4.535

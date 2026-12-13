@@ -1,0 +1,29 @@
+  checker self-test good chain  : flag=ok             -> PASS  {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 3, 'ok': 1}
+  checker self-test two ready   : flag=multi_current  -> PASS  {'ready': 2, 'multi_current': 1, 'no_current': 0, 'gaps': 0, 'overlaps': 1, 'unclosed': 1, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 3, 'ok': 0}
+  checker self-test gap         : flag=gaps           -> PASS  {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 1, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 0}
+  checker self-test overlap     : flag=overlaps       -> PASS  {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 1, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 0}
+  checker self-test inverted    : flag=inverted       -> PASS  {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 1, 'overlaps': 0, 'unclosed': 0, 'inverted': 1, 'latest_not_ready': 0, 'lost': 0, 'rows': 3, 'ok': 0}
+  checker self-test lost upload : flag=lost           -> PASS  {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 1, 'rows': 2, 'ok': 0}
+  checker self-test no current  : flag=no_current     -> PASS  {'ready': 0, 'multi_current': 0, 'no_current': 1, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 1, 'lost': 0, 'rows': 2, 'ok': 0}
+  sequential A_no_txn                       n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential A_no_txn                       n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential B_txn                          n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential B_txn                          n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential B_txn_insert_first             n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential B_txn_insert_first             n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential C_select_for_update            n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential C_select_for_update            n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential C2_advisory_lock               n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential C2_advisory_lock               n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential C2_parent_row_lock             n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential C2_parent_row_lock             n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential C2_advisory_now()              n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential C2_advisory_now()              n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential D_unique_no_retry              n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential D_unique_no_retry              n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential D_unique_retry                 n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential D_unique_retry                 n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  sequential E_serializable_retry (bonus)   n=1: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 2, 'ok': 1}
+  sequential E_serializable_retry (bonus)   n=5: PASS {'ready': 1, 'multi_current': 0, 'no_current': 0, 'gaps': 0, 'overlaps': 0, 'unclosed': 0, 'inverted': 0, 'latest_not_ready': 0, 'lost': 0, 'rows': 6, 'ok': 1}
+  default isolation: read committed; variant E isolation: serializable
+SANITY PASS

@@ -1,0 +1,5 @@
+G1 100% 10000 neo rows 1004.74/1293.99 list 52.73/66.30 (server 28) pg 8.47/9.62
+G1 10% 1000 neo rows 114.85/145.48 list 8.51/12.73 (server 3) pg 3.80/5.02
+G1 1% 100 neo rows 20.77/29.62 list 8.53/13.16 (server 2) pg 2.16/3.35
+G1 0.1% 10 neo rows 4.50/9.10 list 3.28/4.52 (server 0) pg 1.55/1.78
+G1 typical (blocked branch) 3862 neo rows 376.67/485.72 list 21.29/28.18 (server 11) pg 8.04/9.61

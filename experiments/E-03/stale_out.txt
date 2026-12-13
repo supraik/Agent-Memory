@@ -1,0 +1,36 @@
+A, delete at +10s: membership deleted at t=10.4s; team docs visible until t=9.4s; first poll without them t=10.4s; STALE WINDOW = 0.0s (polls=10)
+   t=  1.2s  team-21 docs returned=10
+   t=  7.3s  team-21 docs returned=10
+   t=  8.3s  team-21 docs returned=10
+   t=  9.4s  team-21 docs returned=10
+   t= 10.4s  team-21 docs returned=0  <- after delete
+B, delete at +30s: membership deleted at t=30.4s; team docs visible until t=60.1s; first poll without them t=61.1s; STALE WINDOW = 30.7s (polls=60)
+   t=  0.7s  team-21 docs returned=10
+   t=  9.9s  team-21 docs returned=10
+   t= 20.1s  team-21 docs returned=10
+   t= 27.3s  team-21 docs returned=10
+   t= 28.4s  team-21 docs returned=10
+   t= 29.4s  team-21 docs returned=10
+   t= 30.4s  team-21 docs returned=10  <- after delete
+   t= 31.4s  team-21 docs returned=10  <- after delete
+   t= 32.4s  team-21 docs returned=10  <- after delete
+   t= 33.5s  team-21 docs returned=10  <- after delete
+   t= 39.6s  team-21 docs returned=10  <- after delete
+   t= 49.8s  team-21 docs returned=10  <- after delete
+   t= 60.1s  team-21 docs returned=10  <- after delete
+   t= 61.1s  team-21 docs returned=0  <- after delete
+B, delete at +3s: membership deleted at t=4.0s; team docs visible until t=60.3s; first poll without them t=61.4s; STALE WINDOW = 57.4s (polls=60)
+   t=  0.9s  team-21 docs returned=10
+   t=  1.9s  team-21 docs returned=10
+   t=  3.0s  team-21 docs returned=10
+   t=  4.0s  team-21 docs returned=10  <- after delete
+   t=  5.0s  team-21 docs returned=10  <- after delete
+   t=  6.0s  team-21 docs returned=10  <- after delete
+   t=  7.1s  team-21 docs returned=10  <- after delete
+   t= 10.2s  team-21 docs returned=10  <- after delete
+   t= 20.4s  team-21 docs returned=10  <- after delete
+   t= 29.6s  team-21 docs returned=10  <- after delete
+   t= 39.8s  team-21 docs returned=10  <- after delete
+   t= 50.1s  team-21 docs returned=10  <- after delete
+   t= 60.3s  team-21 docs returned=10  <- after delete
+   t= 61.4s  team-21 docs returned=0  <- after delete

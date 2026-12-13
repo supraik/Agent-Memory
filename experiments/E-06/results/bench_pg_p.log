@@ -1,0 +1,27 @@
+common(8-12%) candidate words: 22
+mid(0.8-1.2%) candidate words: 193
+rare(0.08-0.12%) candidate words: 1647
+cte depth 1 1.339 2.1
+cte depth 2 1.446 2.244
+cte depth 3 1.492 2.125
+cte depth 4 2.096 3.073
+cte depth 5 1.586 2.217
+cte depth 6 1.478 2.084
+cte depth 7 1.713 2.547
+cte depth 8 1.742 2.432
+keyword 100% V1p median 10.36 p95 61.68 rows 10.0
+keyword 100% V2p median 15.75 p95 59.97 rows 10.0
+keyword 10% V1p median 7.23 p95 17.27 rows 10.0
+keyword 10% V2p median 8.02 p95 28.54 rows 10.0
+keyword 1% V1p median 4.43 p95 9.67 rows 7.3
+keyword 1% V2p median 4.46 p95 5.87 rows 7.3
+keyword 0.1% V1p median 4.02 p95 8.87 rows 4.1
+keyword 0.1% V2p median 3.75 p95 5.17 rows 4.1
+vector 100% V1p median 5.36 p95 8.69 rows 10.0
+vector 100% V2p median 5.15 p95 7.00 rows 10.0
+vector 10% V1p median 4.65 p95 6.44 rows 3.7
+vector 10% V2p median 5.12 p95 7.22 rows 3.7
+vector 1% V1p median 4.93 p95 7.11 rows 0.4
+vector 1% V2p median 12.34 p95 18.76 rows 10.0
+vector 0.1% V1p median 4.91 p95 6.78 rows 10.0
+vector 0.1% V2p median 3.85 p95 4.74 rows 10.0

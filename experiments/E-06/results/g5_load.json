@@ -1,0 +1,21 @@
+{
+ "set_embeddings_s": 479.97604149999097,
+ "vector_index_build_s": 43.76378160016611,
+ "index": [
+  {
+   "name": "chunk_emb",
+   "state": "ONLINE",
+   "populationPercent": 100.0,
+   "options": {
+    "indexConfig": {
+     "vector.dimensions": 384,
+     "vector.hnsw.m": 16,
+     "vector.quantization.enabled": true,
+     "vector.similarity_function": "COSINE",
+     "vector.hnsw.ef_construction": 100
+    },
+    "indexProvider": "vector-2.0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "A == B on 50 random users (before revoke)": "PASS",
+ "avg readable docs per user (50 users)": 3574.62,
+ "A == python oracle on same 50": "PASS",
+ "user7 direct grants A rows / B rows (expect 500/500)": [
+  502,
+  502
+ ],
+ "revoke rowcounts A / B": [
+  500,
+  500
+ ],
+ "A == B after revoke (50 users + user7)": "PASS",
+ "user7 readable after revoke == oracle": "PASS",
+ "user7 readable before -> after": [
+  3774,
+  3345
+ ],
+ "after ROLLBACK user7 restored in A and B": "PASS"
+}
+{
+ "mix_by_base_kind": {
+  "private": 5999,
+  "team": 10947,
+  "company": 3054
+ },
+ "docs_with_extra_user_share_or_grant": 3500,
+ "sanity": {
+  "A == B on 50 random users (before revoke)": "PASS",
+  "avg readable docs per user (50 users)": 3574.62,
+  "A == python oracle on same 50": "PASS",
+  "user7 direct grants A rows / B rows (expect 500/500)": [
+   502,
+   502
+  ],
+  "revoke rowcounts A / B": [
+   500,
+   500
+  ],
+  "A == B after revoke (50 users + user7)": "PASS",
+  "user7 readable after revoke == oracle": "PASS",
+  "user7 readable before -> after": [
+   3774,
+   3345
+  ],
+  "after ROLLBACK user7 restored in A and B": "PASS"
+ },
+ "reads": {
+  "1 team (u0, 3361 readable) / count / A": {
+   "n": 30,
+   "median_ms": 3.466,
+   "p95_ms": 4.989,
+   "min_ms": 2.667,
+   "max_ms": 5.081
+  },
+  "1 team (u0, 3361 readable) / count / B": {
+   "n": 30,
+   "median_ms": 8.747,
+   "p95_ms": 10.616,
+   "min_ms": 6.006,
+   "max_ms": 10.634
+  },
+  "1 team (u0, 3361 readable) / ids / A": {
+   "n": 30,
+   "median_ms": 116.072,
+   "p95_ms": 297.56,
+   "min_ms": 86.698,
+   "max_ms": 332.19
+  },
+  "1 team (u0, 3361 readable) / ids / B": {
+   "n": 30,
+   "median_ms": 127.446,
+   "p95_ms": 153.622,
+   "min_ms": 98.826,
+   "max_ms": 154.837
+  },
+  "1 team (u0, 3361 readable) / ids+title / A": {
+   "n": 30,
+   "median_ms": 224.754,
+   "p95_ms": 509.915,
+   "min_ms": 182.306,
+   "max_ms": 544.492
+  },
+  "1 team (u0, 3361 readable) / ids+title / B": {
+   "n": 30,
+   "median_ms": 249.276,
+   "p95_ms": 526.584,
+   "min_ms": 153.165,
+   "max_ms": 584.348
+  },
+  "3 teams (u5, 3962 readable) / count / A": {
+   "n": 30,
+   "median_ms": 5.229,
+   "p95_ms": 8.518,
+   "min_ms": 4.029,
+   "max_ms": 8.824
+  },
+  "3 teams (u5, 3962 readable) / count / B": {
+   "n": 30,
+   "median_ms": 13.583,
+   "p95_ms": 17.638,
+   "min_ms": 10.933,
+   "max_ms": 18.674
+  },
+  "3 teams (u5, 3962 readable) / ids / A": {
+   "n": 30,
+   "median_ms": 153.538,
+   "p95_ms": 192.733,
+   "min_ms": 118.233,
+   "max_ms": 248.416
+  },
+  "3 teams (u5, 3962 readable) / ids / B": {
+   "n": 30,
+   "median_ms": 138.578,
+   "p95_ms": 230.517,
+   "min_ms": 102.726,
+   "max_ms": 309.584
+  },
+  "3 teams (u5, 3962 readable) / ids+title / A": {
+   "n": 30,
+   "median_ms": 219.774,
+   "p95_ms": 393.352,
+   "min_ms": 196.907,
+   "max_ms": 542.183
+  },
+  "3 teams (u5, 3962 readable) / ids+title / B": {
+   "n": 30,
+   "median_ms": 228.678,
+   "p95_ms": 301.85,
+   "min_ms": 192.747,
+   "max_ms": 329.315
+  }
+ },
+ "chunk_reads_count_3teams": {
+  "A": {
+   "n": 10,
+   "median_ms": 43.436,
+   "p95_ms": 50.7,
+   "min_ms": 33.729,
+   "max_ms": 50.7
+  },
+  "B": {
+   "n": 10,
+   "median_ms": 28.593,
+   "p95_ms": 36.041,
+   "min_ms": 24.151,
+   "max_ms": 36.041
+  }
+ },
+ "revoke_500": {
+  "A single UPDATE (500 docs)": {
+   "n": 7,
+   "median_ms": 15.05,
+   "p95_ms": 23.399,
+   "min_ms": 11.197,
+   "max_ms": 23.399,
+   "rows_affected": 500
+  },
+  "A loop of 500 UPDATEs, 1 txn": {
+   "n": 7,
+   "median_ms": 1091.429,
+   "p95_ms": 1237.328,
+   "min_ms": 986.528,
+   "max_ms": 1237.328,
+   "rows_affected": 500
+  },
+  "B single DELETE (500 rows)": {
+   "n": 7,
+   "median_ms": 9.284,
+   "p95_ms": 14.881,
+   "min_ms": 6.186,
+   "max_ms": 14.881,
+   "rows_affected": 500
+  },
+  "B loop of 500 DELETEs, 1 txn": {
+   "n": 7,
+   "median_ms": 1234.488,
+   "p95_ms": 1494.102,
+   "min_ms": 815.022,
+   "max_ms": 1494.102,
+   "rows_affected": 500
+  }
+ },
+ "team_removal": {
+  "user": 9,
+  "team": 14,
+  "readable_before": 3925,
+  "readable_after_A": 3651,
+  "readable_after_B": 3651,
+  "A==B after removal": "PASS",
+  "tuple_delta [ins,upd,del] per table": {
+   "memberships": [
+    0,
+    0,
+    1
+   ],
+   "documents": [
+    0,
+    0,
+    0
+   ],
+   "document_access": [
+    0,
+    0,
+    0
+   ]
+  },
+  "docs carrying that team token": 280,
+  "A and B: membership DELETE only": {
+   "n": 7,
+   "median_ms": 1.614,
+   "p95_ms": 2.917,
+   "min_ms": 1.31,
+   "max_ms": 2.917,
+   "rows_affected": 1
+  },
+  "design C (user tokens copied onto docs): membership DELETE + doc UPDATEs": {
+   "n": 7,
+   "median_ms": 31.282,
+   "p95_ms": 35.46,
+   "min_ms": 20.263,
+   "max_ms": 35.46,
+   "rows_affected": 280
+  }
+ },
+ "chunks": {
+  "A chunks: revoke 500 docs = 10,000 rows": {
+   "n": 5,
+   "median_ms": 252.111,
+   "p95_ms": 280.132,
+   "min_ms": 151.4,
+   "max_ms": 280.132,
+   "rows_affected": 10000
+  },
+  "bloat (one committed revoke, no vacuum between)": {
+   "rows": 10000,
+   "update ms": 118.2,
+   "sizes before": {
+    "chunks_a_total": 93249536,
+    "chunks_a_heap": 74473472,
+    "chunks_a_gin": 2957312
+   },
+   "after revoke": {
+    "chunks_a_total": 93249536,
+    "chunks_a_heap": 74473472,
+    "chunks_a_gin": 2957312
+   },
+   "after VACUUM": {
+    "chunks_a_total": 93249536,
+    "chunks_a_heap": 74473472,
+    "chunks_a_gin": 2957312
+   },
+   "n_dead_tup after revoke (may lag)": 30000
+  },
+  "B chunks: revoke 500 docs": {
+   "same DELETE as in (2), 0 chunk rows touched": {
+    "n": 7,
+    "median_ms": 9.284,
+    "p95_ms": 14.881,
+    "min_ms": 6.186,
+    "max_ms": 14.881,
+    "rows_affected": 500
+   }
+  },
+  "chunk-level sanity: readable chunk count for user7 after revoke, A vs B": [
+   "PASS",
+   66900,
+   66900
+  ]
+ },
+ "env": {
+  "server": "16.16 (Debian 16.16-1.pgdg12+1)",
+  "psycopg": "3.3.9",
+  "shared_buffers": "128MB",
+  "sizes_bytes": {
+   "documents_total": 7159808,
+   "document_access_total": 3342336,
+   "documents_gin_idx": 253952,
+   "document_access_scope_idx": 974848,
+   "chunks_a_total": 93585408,
+   "chunks_b_total": 72278016
+  },
+  "avg_scopes_per_doc": 1.5173,
+  "document_access_rows": 30346
+ }
+}

@@ -1,0 +1,110 @@
+-- user 5, tokens ['user:5', 'company', 'team:2', 'team:1', 'team:5']
+-- A (ids)
+Sort  (cost=1127.53..1137.31 rows=3915 width=4) (actual time=4.044..4.374 rows=3962 loops=1)
+  Sort Key: id
+  Sort Method: quicksort  Memory: 97kB
+  Buffers: shared hit=773
+  ->  Bitmap Heap Scan on documents  (cost=84.97..893.90 rows=3915 width=4) (actual time=1.342..3.538 rows=3962 loops=1)
+        Recheck Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+        Heap Blocks: exact=758
+        Buffers: shared hit=773
+        ->  Bitmap Index Scan on documents_scopes_gin  (cost=0.00..83.99 rows=3915 width=0) (actual time=1.190..1.191 rows=4040 loops=1)
+              Index Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+              Buffers: shared hit=15
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.194 ms
+Execution Time: 4.784 ms
+
+-- B (ids)
+Merge Semi Join  (cost=384.35..1053.85 rows=3968 width=4) (actual time=2.474..14.015 rows=3962 loops=1)
+  Merge Cond: (d.id = a.document_id)
+  Buffers: shared hit=1008
+  ->  Index Only Scan using documents_pkey on documents d  (cost=0.29..558.98 rows=20513 width=4) (actual time=0.014..6.701 rows=19998 loops=1)
+        Heap Fetches: 9765
+        Buffers: shared hit=419
+  ->  Sort  (cost=384.06..393.98 rows=3968 width=4) (actual time=2.454..2.921 rows=3970 loops=1)
+        Sort Key: a.document_id
+        Sort Method: quicksort  Memory: 97kB
+        Buffers: shared hit=589
+        ->  Index Only Scan using document_access_scope on document_access a  (cost=0.29..146.89 rows=3968 width=4) (actual time=0.033..1.863 rows=3970 loops=1)
+              Index Cond: (scope = ANY ('{user:5,company,team:2,team:1,team:5}'::text[]))
+              Heap Fetches: 3846
+              Buffers: shared hit=589
+Planning:
+  Buffers: shared hit=14
+Planning Time: 0.357 ms
+Execution Time: 14.377 ms
+
+-- A (count)
+Aggregate  (cost=903.69..903.70 rows=1 width=8) (actual time=4.113..4.117 rows=1 loops=1)
+  Buffers: shared hit=773
+  ->  Bitmap Heap Scan on documents  (cost=84.97..893.90 rows=3915 width=0) (actual time=1.088..3.515 rows=3962 loops=1)
+        Recheck Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+        Heap Blocks: exact=758
+        Buffers: shared hit=773
+        ->  Bitmap Index Scan on documents_scopes_gin  (cost=0.00..83.99 rows=3915 width=0) (actual time=0.933..0.935 rows=4040 loops=1)
+              Index Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+              Buffers: shared hit=15
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.128 ms
+Execution Time: 4.163 ms
+
+-- B (count)
+Aggregate  (cost=888.19..888.20 rows=1 width=8) (actual time=13.512..13.517 rows=1 loops=1)
+  Buffers: shared hit=1008
+  ->  Hash Semi Join  (cost=196.78..878.27 rows=3968 width=0) (actual time=3.357..13.180 rows=3962 loops=1)
+        Hash Cond: (d.id = a.document_id)
+        Buffers: shared hit=1008
+        ->  Index Only Scan using documents_pkey on documents d  (cost=0.29..558.98 rows=20513 width=4) (actual time=0.016..4.852 rows=20000 loops=1)
+              Heap Fetches: 9767
+              Buffers: shared hit=419
+        ->  Hash  (cost=146.89..146.89 rows=3968 width=4) (actual time=3.326..3.328 rows=3970 loops=1)
+              Buckets: 4096  Batches: 1  Memory Usage: 172kB
+              Buffers: shared hit=589
+              ->  Index Only Scan using document_access_scope on document_access a  (cost=0.29..146.89 rows=3968 width=4) (actual time=0.043..2.437 rows=3970 loops=1)
+                    Index Cond: (scope = ANY ('{user:5,company,team:2,team:1,team:5}'::text[]))
+                    Heap Fetches: 3846
+                    Buffers: shared hit=589
+Planning:
+  Buffers: shared hit=14
+Planning Time: 0.314 ms
+Execution Time: 13.560 ms
+
+-- A chunks (count)
+Aggregate  (cost=10575.96..10575.97 rows=1 width=8) (actual time=51.257..51.260 rows=1 loops=1)
+  Buffers: shared hit=8905
+  ->  Bitmap Heap Scan on chunks_a  (cost=558.96..10385.46 rows=76200 width=0) (actual time=17.449..45.370 rows=79240 loops=1)
+        Recheck Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+        Heap Blocks: exact=8874
+        Buffers: shared hit=8905
+        ->  Bitmap Index Scan on chunks_a_gin  (cost=0.00..539.91 rows=76200 width=0) (actual time=15.520..15.521 rows=79240 loops=1)
+              Index Cond: (reader_scopes && '{user:5,company,team:2,team:1,team:5}'::text[])
+              Buffers: shared hit=31
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.219 ms
+Execution Time: 51.319 ms
+
+-- B chunks (count)
+Aggregate  (cost=5646.24..5646.25 rows=1 width=8) (actual time=46.163..46.165 rows=1 loops=1)
+  Buffers: shared hit=12476
+  ->  Nested Loop  (cost=157.24..5447.79 rows=79380 width=0) (actual time=3.061..39.071 rows=79240 loops=1)
+        Buffers: shared hit=12476
+        ->  HashAggregate  (cost=156.81..195.11 rows=3830 width=4) (actual time=3.030..4.340 rows=3962 loops=1)
+              Group Key: a.document_id
+              Batches: 1  Memory Usage: 465kB
+              Buffers: shared hit=589
+              ->  Index Only Scan using document_access_scope on document_access a  (cost=0.29..146.89 rows=3968 width=4) (actual time=0.043..2.078 rows=3970 loops=1)
+                    Index Cond: (scope = ANY ('{user:5,company,team:2,team:1,team:5}'::text[]))
+                    Heap Fetches: 3846
+                    Buffers: shared hit=589
+        ->  Index Only Scan using chunks_b_doc on chunks_b c  (cost=0.42..1.17 rows=20 width=4) (actual time=0.004..0.006 rows=20 loops=3962)
+              Index Cond: (document_id = a.document_id)
+              Heap Fetches: 0
+              Buffers: shared hit=11887
+Planning:
+  Buffers: shared hit=15
+Planning Time: 0.390 ms
+Execution Time: 46.251 ms

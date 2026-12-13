@@ -1,0 +1,34 @@
+{
+ "small_tables_s": 0.5228045999538153,
+ "chunks_copy_s": 22.890595600008965,
+ "index_documents_scopes_gin_s": 0.02721409988589585,
+ "index_documents_blocked_gin_s": 0.00773700000718236,
+ "index_document_access_scope_s": 0.04327140003442764,
+ "index_document_blocked_name_s": 0.012123199878260493,
+ "index_chunks_document_id_s": 0.17248590011149645,
+ "index_chunks_scopes_gin_s": 0.39256269996985793,
+ "index_chunks_blocked_gin_s": 0.1572988999541849,
+ "index_chunks_tsv_gin_s": 4.789923000149429,
+ "index_chunks_hnsw_s": 23.464630000060424,
+ "vacuum_analyze_s": 1.8950423998758197,
+ "db_size_bytes": 1064485391,
+ "sizes": {
+  "chunks_scopes_gin": 958464,
+  "chunks_blocked_gin": 311296,
+  "chunks_tsv_gin": 35217408,
+  "documents": 1499136,
+  "document_access": 2301952,
+  "chunks_hnsw": 409608192,
+  "document_blocked": 163840,
+  "chunks": 1051967488,
+  "documents_scopes_gin": 147456
+ },
+ "counts": {
+  "users": 1000,
+  "memberships": 1345,
+  "documents": 10000,
+  "document_access": 24876,
+  "document_blocked": 782,
+  "chunks": 200000
+ }
+}

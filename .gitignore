@@ -1,0 +1,13 @@
+# third-party clone (has its own git history)
+claw-code/
+
+# local Python environments and caches
+.venv/
+.uv/
+.tools/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# regenerable benchmark data (E-06 is ~340 MB)
+experiments/E-06/data/

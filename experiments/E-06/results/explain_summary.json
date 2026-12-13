@@ -1,0 +1,1221 @@
+[
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 28.204,
+  "planning_ms": 2.182,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=378.81..378.84 rows=10 width=8) (actual time=27.732..27.742 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 200000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 118.804,
+  "planning_ms": 0.997,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2333.26..2333.28 rows=10 width=8) (actual time=118.693..118.705 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 6.307,
+  "planning_ms": 9.189,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=7298.17..7298.20 rows=10 width=8) (actual time=6.204..6.207 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 26.702,
+  "planning_ms": 0.583,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=450.92..450.92 rows=2 width=8) (actual time=26.591..26.604 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "document_access_scope",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 200000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 147.938,
+  "planning_ms": 0.765,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=4841.17..4841.19 rows=10 width=8) (actual time=147.849..147.863 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 5.236,
+  "planning_ms": 0.222,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=7293.71..7293.73 rows=10 width=8) (actual time=5.217..5.219 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [
+   "documents"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 9.825,
+  "planning_ms": 0.23,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=7686.21..7686.24 rows=10 width=8) (actual time=9.790..9.795 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "100%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 4.628,
+  "planning_ms": 0.429,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=378.81..378.84 rows=10 width=8) (actual time=4.540..4.553 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 20000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 15.662,
+  "planning_ms": 0.586,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2333.26..2333.28 rows=10 width=8) (actual time=15.582..15.592 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 2.159,
+  "planning_ms": 0.885,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2119.45..2119.48 rows=10 width=8) (actual time=2.119..2.122 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 3.819,
+  "planning_ms": 0.385,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=450.92..450.92 rows=2 width=8) (actual time=3.740..3.750 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "document_access_scope",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 20000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 15.981,
+  "planning_ms": 0.686,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=4841.17..4841.19 rows=10 width=8) (actual time=15.885..15.901 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 4.672,
+  "planning_ms": 0.361,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=1059.37..1059.40 rows=10 width=8) (actual time=4.578..4.628 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_tsv_gin",
+   "documents_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 5.123,
+  "planning_ms": 0.327,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=7411.41..7411.44 rows=10 width=8) (actual time=5.084..5.088 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "10%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.878,
+  "planning_ms": 0.36,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=378.81..378.84 rows=10 width=8) (actual time=0.815..0.819 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 2000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 2.925,
+  "planning_ms": 0.45,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2333.26..2333.28 rows=10 width=8) (actual time=2.873..2.879 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.61,
+  "planning_ms": 0.191,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=484.75..484.77 rows=10 width=8) (actual time=0.590..0.593 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.038,
+  "planning_ms": 0.296,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=450.92..450.92 rows=2 width=8) (actual time=0.985..0.990 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "document_access_scope",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 2000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.581,
+  "planning_ms": 0.501,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=4841.17..4841.19 rows=10 width=8) (actual time=1.522..1.530 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.599,
+  "planning_ms": 0.18,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=160.27..160.30 rows=10 width=8) (actual time=0.581..0.583 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 2000,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.307,
+  "planning_ms": 0.23,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2164.89..2164.92 rows=10 width=8) (actual time=1.285..1.288 rows=10 loops=1)",
+  "kind": "keyword",
+  "fraction": "1%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.539,
+  "planning_ms": 0.266,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=378.81..378.84 rows=10 width=8) (actual time=0.489..0.496 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 200,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.545,
+  "planning_ms": 1.191,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=2333.26..2333.28 rows=10 width=8) (actual time=0.375..0.379 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.526,
+  "planning_ms": 0.166,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=81.34..81.35 rows=2 width=8) (actual time=0.504..0.507 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "chunks_tsv_gin",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.797,
+  "planning_ms": 0.349,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=450.92..450.92 rows=2 width=8) (actual time=0.682..0.686 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "document_access_scope",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 200,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.37,
+  "planning_ms": 0.539,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=4841.17..4841.19 rows=10 width=8) (actual time=0.320..0.323 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin",
+   "chunks_tsv_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.438,
+  "planning_ms": 0.231,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=68.11..68.11 rows=2 width=8) (actual time=0.403..0.405 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 200,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.17,
+  "planning_ms": 0.272,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 2,
+  "top_node": "Limit  (cost=303.11..303.12 rows=3 width=8) (actual time=0.151..0.152 rows=2 loops=1)",
+  "kind": "keyword",
+  "fraction": "0.1%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 2.249,
+  "planning_ms": 0.261,
+  "hnsw_used": true,
+  "hnsw_rows_out": 10,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=966.34..2654.92 rows=10 width=12) (actual time=2.094..2.190 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 673.492,
+  "planning_ms": 0.305,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2394.30..2394.33 rows=10 width=12) (actual time=673.424..673.438 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 2.701,
+  "planning_ms": 8.321,
+  "hnsw_used": true,
+  "hnsw_rows_out": 10,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=755.34..781.71 rows=10 width=12) (actual time=2.529..2.647 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 673.665,
+  "planning_ms": 0.603,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=457.09..457.12 rows=10 width=12) (actual time=673.538..673.550 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "document_access_pkey",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.266,
+  "planning_ms": 0.487,
+  "hnsw_used": true,
+  "hnsw_rows_out": 10,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=966.90..1809.31 rows=10 width=12) (actual time=1.117..1.216 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.865,
+  "planning_ms": 0.095,
+  "hnsw_used": true,
+  "hnsw_rows_out": 10,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=730.34..747.08 rows=10 width=12) (actual time=0.800..0.853 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "documents_pkey"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.819,
+  "planning_ms": 0.2,
+  "hnsw_used": true,
+  "hnsw_rows_out": 10,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=730.63..747.73 rows=10 width=12) (actual time=0.701..0.775 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "100%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 39,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.018,
+  "planning_ms": 0.215,
+  "hnsw_used": true,
+  "hnsw_rows_out": 1,
+  "rows_returned": 1,
+  "top_node": "Limit  (cost=966.34..2654.92 rows=10 width=12) (actual time=0.945..0.980 rows=1 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 61.699,
+  "planning_ms": 0.315,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2394.30..2394.33 rows=10 width=12) (actual time=61.632..61.643 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 39,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.882,
+  "planning_ms": 0.492,
+  "hnsw_used": true,
+  "hnsw_rows_out": 1,
+  "rows_returned": 1,
+  "top_node": "Limit  (cost=732.84..899.08 rows=10 width=12) (actual time=0.847..0.870 rows=1 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 64.653,
+  "planning_ms": 0.245,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=457.09..457.12 rows=10 width=12) (actual time=64.583..64.593 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "document_access_pkey",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 80,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.226,
+  "planning_ms": 0.474,
+  "hnsw_used": true,
+  "hnsw_rows_out": 40,
+  "rows_returned": 1,
+  "top_node": "Limit  (cost=966.90..1809.31 rows=10 width=12) (actual time=1.030..1.166 rows=1 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 39,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.983,
+  "planning_ms": 0.13,
+  "hnsw_used": true,
+  "hnsw_rows_out": 1,
+  "rows_returned": 1,
+  "top_node": "Limit  (cost=730.34..898.04 rows=10 width=12) (actual time=0.932..0.971 rows=1 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "documents_pkey"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 14,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.097,
+  "planning_ms": 0.239,
+  "hnsw_used": true,
+  "hnsw_rows_out": 40,
+  "rows_returned": 1,
+  "top_node": "Limit  (cost=730.63..901.00 rows=10 width=12) (actual time=1.014..1.055 rows=1 loops=1)",
+  "kind": "vector",
+  "fraction": "10%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 40,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.814,
+  "planning_ms": 0.262,
+  "hnsw_used": true,
+  "hnsw_rows_out": 0,
+  "rows_returned": 0,
+  "top_node": "Limit  (cost=966.34..2654.92 rows=10 width=12) (actual time=0.767..0.770 rows=0 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 6.807,
+  "planning_ms": 0.356,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2394.30..2394.33 rows=10 width=12) (actual time=6.748..6.756 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_document_id"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 5.761,
+  "planning_ms": 0.103,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=767.03..767.05 rows=10 width=12) (actual time=5.745..5.747 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 6.726,
+  "planning_ms": 0.26,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=457.09..457.12 rows=10 width=12) (actual time=6.665..6.673 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "document_access_pkey",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 120,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.226,
+  "planning_ms": 0.47,
+  "hnsw_used": true,
+  "hnsw_rows_out": 40,
+  "rows_returned": 0,
+  "top_node": "Limit  (cost=966.90..1809.31 rows=10 width=12) (actual time=1.124..1.127 rows=0 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 40,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.897,
+  "planning_ms": 0.097,
+  "hnsw_used": true,
+  "hnsw_rows_out": 0,
+  "rows_returned": 0,
+  "top_node": "Limit  (cost=730.34..2385.48 rows=10 width=12) (actual time=0.886..0.886 rows=0 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 6.125,
+  "planning_ms": 0.338,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2227.78..2227.80 rows=10 width=12) (actual time=6.099..6.102 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "1%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 40,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.336,
+  "planning_ms": 0.386,
+  "hnsw_used": true,
+  "hnsw_rows_out": 0,
+  "rows_returned": 0,
+  "top_node": "Limit  (cost=966.34..2654.92 rows=10 width=12) (actual time=1.273..1.277 rows=0 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V1"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.152,
+  "planning_ms": 0.359,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=2394.30..2394.33 rows=10 width=12) (actual time=1.090..1.098 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V2"
+ },
+ {
+  "indexes": [
+   "chunks_document_id"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.917,
+  "planning_ms": 0.087,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=87.50..87.53 rows=10 width=12) (actual time=0.896..0.898 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.861,
+  "planning_ms": 0.251,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=457.09..457.12 rows=10 width=12) (actual time=0.808..0.814 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V3b"
+ },
+ {
+  "indexes": [
+   "chunks_hnsw",
+   "document_access_pkey",
+   "document_blocked_pkey",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 120,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.193,
+  "planning_ms": 0.487,
+  "hnsw_used": true,
+  "hnsw_rows_out": 40,
+  "rows_returned": 0,
+  "top_node": "Limit  (cost=966.90..1809.31 rows=10 width=12) (actual time=1.145..1.149 rows=0 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V4"
+ },
+ {
+  "indexes": [
+   "chunks_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.7,
+  "planning_ms": 0.14,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=840.00..840.03 rows=10 width=12) (actual time=0.685..0.686 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V1p"
+ },
+ {
+  "indexes": [
+   "chunks_document_id",
+   "documents_scopes_gin"
+  ],
+  "seq_scans": [],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 1.036,
+  "planning_ms": 0.249,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 10,
+  "top_node": "Limit  (cost=310.55..310.57 rows=10 width=12) (actual time=1.006..1.009 rows=10 loops=1)",
+  "kind": "vector",
+  "fraction": "0.1%",
+  "variant": "V2p"
+ },
+ {
+  "indexes": [
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 3.894,
+  "planning_ms": 0.201,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 1,
+  "top_node": "Aggregate  (cost=369.58..369.59 rows=1 width=32) (actual time=3.840..3.846 rows=1 loops=1)",
+  "kind": "v3_step1",
+  "fraction": "100%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.73,
+  "planning_ms": 0.198,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 1,
+  "top_node": "Aggregate  (cost=369.58..369.59 rows=1 width=32) (actual time=0.688..0.690 rows=1 loops=1)",
+  "kind": "v3_step1",
+  "fraction": "10%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.28,
+  "planning_ms": 0.184,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 1,
+  "top_node": "Aggregate  (cost=369.58..369.59 rows=1 width=32) (actual time=0.241..0.243 rows=1 loops=1)",
+  "kind": "v3_step1",
+  "fraction": "1%",
+  "variant": "V3"
+ },
+ {
+  "indexes": [
+   "documents_scopes_gin",
+   "memberships_pkey",
+   "users_pkey"
+  ],
+  "seq_scans": [
+   "users"
+  ],
+  "rows_removed_by_filter": 0,
+  "rows_removed_by_recheck": 0,
+  "execution_ms": 0.227,
+  "planning_ms": 0.28,
+  "hnsw_used": false,
+  "hnsw_rows_out": null,
+  "rows_returned": 1,
+  "top_node": "Aggregate  (cost=369.58..369.59 rows=1 width=32) (actual time=0.187..0.189 rows=1 loops=1)",
+  "kind": "v3_step1",
+  "fraction": "0.1%",
+  "variant": "V3"
+ }
+]

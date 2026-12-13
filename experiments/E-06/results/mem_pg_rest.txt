@@ -1,0 +1,3 @@
+PG at rest after Part 1:
+minimem-e06 1.162GiB / 7.575GiB 0.01%
+1015 MB|1064647703

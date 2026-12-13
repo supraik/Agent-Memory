@@ -1,0 +1,59 @@
+common(8-12%) candidate words: 22
+mid(0.8-1.2%) candidate words: 193
+rare(0.08-0.12%) candidate words: 1647
+keyword 100% V1 ['chunks_scopes_gin', 'chunks_tsv_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 28.204
+keyword 100% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 200000 None 10 118.804
+keyword 100% V3 ['chunks_tsv_gin'] [] 0 None 10 6.307
+keyword 100% V3b ['chunks_document_id', 'chunks_tsv_gin', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 26.702
+keyword 100% V4 ['chunks_document_id', 'document_access_scope', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 200000 None 10 147.938
+keyword 100% V1p ['chunks_tsv_gin'] [] 0 None 10 5.236
+keyword 100% V2p ['chunks_tsv_gin'] ['documents'] 0 None 10 9.825
+keyword 10% V1 ['chunks_scopes_gin', 'chunks_tsv_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 4.628
+keyword 10% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 20000 None 10 15.662
+keyword 10% V3 ['chunks_document_id', 'chunks_tsv_gin'] [] 0 None 10 2.159
+keyword 10% V3b ['chunks_document_id', 'chunks_tsv_gin', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 3.819
+keyword 10% V4 ['chunks_document_id', 'document_access_scope', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 20000 None 10 15.981
+keyword 10% V1p ['chunks_scopes_gin', 'chunks_tsv_gin'] [] 0 None 10 4.672
+keyword 10% V2p ['chunks_tsv_gin', 'documents_scopes_gin'] [] 0 None 10 5.123
+keyword 1% V1 ['chunks_scopes_gin', 'chunks_tsv_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 0.878
+keyword 1% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 2000 None 10 2.925
+keyword 1% V3 ['chunks_document_id', 'chunks_tsv_gin'] [] 0 None 10 0.61
+keyword 1% V3b ['chunks_document_id', 'chunks_tsv_gin', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 1.038
+keyword 1% V4 ['chunks_document_id', 'document_access_scope', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 2000 None 10 1.581
+keyword 1% V1p ['chunks_scopes_gin', 'chunks_tsv_gin'] [] 0 None 10 0.599
+keyword 1% V2p ['chunks_document_id', 'documents_scopes_gin'] [] 2000 None 10 1.307
+keyword 0.1% V1 ['chunks_scopes_gin', 'chunks_tsv_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 2 0.539
+keyword 0.1% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 200 None 2 0.545
+keyword 0.1% V3 ['chunks_document_id', 'chunks_tsv_gin'] [] 0 None 2 0.526
+keyword 0.1% V3b ['chunks_document_id', 'chunks_tsv_gin', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 2 0.797
+keyword 0.1% V4 ['chunks_document_id', 'document_access_scope', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 200 None 2 0.37
+keyword 0.1% V1p ['chunks_scopes_gin', 'chunks_tsv_gin'] [] 0 None 2 0.438
+keyword 0.1% V2p ['chunks_document_id', 'documents_scopes_gin'] [] 200 None 2 0.17
+vector 100% V1 ['chunks_hnsw', 'memberships_pkey', 'users_pkey'] ['users'] 0 10 10 2.249
+vector 100% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 673.492
+vector 100% V3 ['chunks_hnsw'] [] 0 10 10 2.701
+vector 100% V3b ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 673.665
+vector 100% V4 ['chunks_hnsw', 'document_access_pkey', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 0 10 10 1.266
+vector 100% V1p ['chunks_hnsw'] [] 0 10 10 0.865
+vector 100% V2p ['chunks_hnsw', 'documents_pkey'] [] 0 10 10 0.819
+vector 10% V1 ['chunks_hnsw', 'memberships_pkey', 'users_pkey'] ['users'] 39 1 1 1.018
+vector 10% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 61.699
+vector 10% V3 ['chunks_hnsw'] [] 39 1 1 0.882
+vector 10% V3b ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 64.653
+vector 10% V4 ['chunks_hnsw', 'document_access_pkey', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 80 40 1 1.226
+vector 10% V1p ['chunks_hnsw'] [] 39 1 1 0.983
+vector 10% V2p ['chunks_hnsw', 'documents_pkey'] [] 14 40 1 1.097
+vector 1% V1 ['chunks_hnsw', 'memberships_pkey', 'users_pkey'] ['users'] 40 0 0 0.814
+vector 1% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 6.807
+vector 1% V3 ['chunks_document_id'] [] 0 None 10 5.761
+vector 1% V3b ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 6.726
+vector 1% V4 ['chunks_hnsw', 'document_access_pkey', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 120 40 0 1.226
+vector 1% V1p ['chunks_hnsw'] [] 40 0 0 0.897
+vector 1% V2p ['chunks_document_id', 'documents_scopes_gin'] [] 0 None 10 6.125
+vector 0.1% V1 ['chunks_hnsw', 'memberships_pkey', 'users_pkey'] ['users'] 40 0 0 1.336
+vector 0.1% V2 ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 1.152
+vector 0.1% V3 ['chunks_document_id'] [] 0 None 10 0.917
+vector 0.1% V3b ['chunks_document_id', 'documents_scopes_gin', 'memberships_pkey', 'users_pkey'] ['users'] 0 None 10 0.861
+vector 0.1% V4 ['chunks_hnsw', 'document_access_pkey', 'document_blocked_pkey', 'memberships_pkey', 'users_pkey'] ['users'] 120 40 0 1.193
+vector 0.1% V1p ['chunks_scopes_gin'] [] 0 None 10 0.7
+vector 0.1% V2p ['chunks_document_id', 'documents_scopes_gin'] [] 0 None 10 1.036

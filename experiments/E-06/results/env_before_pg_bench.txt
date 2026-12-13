@@ -1,0 +1,20 @@
+Sat Dec 12 22:31:16 IST 2026
+minimem-e06 Up 5 minutes
+0.46 0.54 0.27 4/355 127
+
+Name                       CPU
+----                       ---
+Code                 4557.0625
+chrome               3748.4375
+com.docker.backend 3702.328125
+chrome               3647.8125
+Code                2618.53125
+PSExpressCore        1619.3125
+chrome                     464
+chrome               433.59375
+Code                312.921875
+explorer            310.671875
+
+
+
+host CPU load %: 48

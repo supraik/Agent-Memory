@@ -1,0 +1,8 @@
+graph sanity PASS [] [] 2130
+G3a V2 documents.reader_scopes (array_remove) 500 10.15
+G3a V4 document_access (DELETE) 500 4.14
+G3a V1 chunks.reader_scopes copied (10,000 chunk rows) + documents 10500 6223.84
+G3a neo 500 14.08
+G3b pg DELETE memberships 2.34
+G3b neo4j delete MEMBER_OF 5.51
+G3c {'X': 41, 'M_moved': 10, 'old_manager': 5, 'blocked_manager_A': 5, 'new_manager': 0, 'subtree_size': 29, 'readable_before': 3746, 'readable_after_ref': 3756, 'gained': 10, 'pg_after_matches_ref': True, 'pg_subtree_all_match': True, 'pg_after_move_back_matches_before': True, 'neo_after_matches_ref': True, 'neo_subtree_all_match': True, 'neo_after_move_back_matches_before': True} 2.76 6.01

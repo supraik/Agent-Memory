@@ -1,0 +1,10 @@
+502 docs with user:7 grant
+baseline after VACUUM FULL          heap=  72.70MB gin=  2.61MB total=  87.45MB
+after revoke #1 (10040 rows)        heap=  74.48MB gin=  2.96MB total=  89.72MB
+after re-grant #1                   heap=  76.42MB gin=  3.50MB total=  92.66MB
+after revoke #2 (10040 rows)        heap=  78.20MB gin=  3.84MB total=  95.53MB
+after re-grant #2                   heap=  80.13MB gin=  4.38MB total=  98.00MB
+after revoke #3 (10040 rows)        heap=  81.91MB gin=  4.72MB total= 100.11MB
+after re-grant #3                   heap=  83.85MB gin=  5.26MB total= 103.69MB
+after VACUUM (no FULL) {'heap': 83853312, 'gin': 5316608, 'total': 103776256, 'dead': None}
+after VACUUM FULL {'heap': 72679424, 'gin': 2613248, 'total': 87433216, 'dead': None}

@@ -1,0 +1,158 @@
+{
+ "lines_per_doc": 500,
+ "docs": 200,
+ "greps": {
+  "rare": {
+   "B_no_trgm": {
+    "median_ms": 151.23289998155087,
+    "p95_ms": 187.59350012987852,
+    "n": 10,
+    "min_ms": 96.34859999641776
+   },
+   "B_trgm": {
+    "median_ms": 8.180799894034863,
+    "p95_ms": 31.44560009241104,
+    "n": 10,
+    "min_ms": 4.921999992802739
+   },
+   "A_sql_split": {
+    "median_ms": 97.71490003913641,
+    "p95_ms": 128.02240019664168,
+    "n": 10,
+    "min_ms": 81.55589993111789
+   },
+   "A_fetch_python": {
+    "median_ms": 372.7471500169486,
+    "p95_ms": 593.7079999130219,
+    "n": 10,
+    "min_ms": 215.77999996952713
+   },
+   "A_sql_body_trgm_prefilter": {
+    "median_ms": 156.64495003875345,
+    "p95_ms": 218.79039984196424,
+    "n": 10,
+    "min_ms": 93.22089981287718
+   }
+  },
+  "common": {
+   "B_no_trgm": {
+    "median_ms": 738.9718500198796,
+    "p95_ms": 879.9006999470294,
+    "n": 10,
+    "min_ms": 499.25510003231466
+   },
+   "B_trgm": {
+    "median_ms": 508.19149997550994,
+    "p95_ms": 647.1732999198139,
+    "n": 10,
+    "min_ms": 342.9683998692781
+   },
+   "A_sql_split": {
+    "median_ms": 760.4551500407979,
+    "p95_ms": 1056.9094000384212,
+    "n": 10,
+    "min_ms": 528.1246998347342
+   },
+   "A_fetch_python": {
+    "median_ms": 378.2586999004707,
+    "p95_ms": 458.6831000633538,
+    "n": 10,
+    "min_ms": 325.2311998512596
+   },
+   "A_sql_body_trgm_prefilter": {
+    "median_ms": 468.1532500544563,
+    "p95_ms": 667.9114999715239,
+    "n": 10,
+    "min_ms": 411.8878999724984
+   }
+  }
+ },
+ "reads": {
+  "A_sql_slice": {
+   "median_ms": 5.7030998868867755,
+   "p95_ms": 21.85219991952181,
+   "n": 30,
+   "min_ms": 3.2323000486940145
+  },
+  "A_fetch_py": {
+   "median_ms": 2.8695500222966075,
+   "p95_ms": 4.304799949750304,
+   "n": 30,
+   "min_ms": 1.954900100827217
+  },
+  "B_range": {
+   "median_ms": 15.54125000257045,
+   "p95_ms": 27.069699950516224,
+   "n": 30,
+   "min_ms": 4.006699891760945
+  },
+  "rows_returned": 51
+ },
+ "sanity": {
+  "read_equal": true,
+  "rare": {
+   "hits": 61,
+   "expected_approx": 50,
+   "all_equal": true,
+   "variants": [
+    "A_fetch_python",
+    "A_sql_body_trgm_prefilter",
+    "A_sql_split",
+    "B_no_trgm",
+    "B_trgm"
+   ]
+  },
+  "common": {
+   "hits": 2442,
+   "expected_approx": 2500,
+   "all_equal": true,
+   "variants": [
+    "A_fetch_python",
+    "A_sql_body_trgm_prefilter",
+    "A_sql_split",
+    "B_no_trgm",
+    "B_trgm"
+   ]
+  }
+ },
+ "gen_seconds": 1.3393855094909668,
+ "file_bytes": {
+  "a": 7857936,
+  "b": 8481444,
+  "d": 1092
+ },
+ "ingest_s": {
+  "A": 0.42207109997980297,
+  "B": 0.5189415998756886
+ },
+ "b_rows": 100000,
+ "storage": {
+  "A": {
+   "table_bytes": 2940928,
+   "indexes_bytes": 16384,
+   "total_bytes": 2957312
+  },
+  "B_no_trgm": {
+   "table_bytes": 12361728,
+   "indexes_bytes": 2252800,
+   "total_bytes": 14614528
+  },
+  "B_trgm_index_bytes": 13074432,
+  "B_with_trgm": {
+   "table_bytes": 11870208,
+   "indexes_bytes": 15327232,
+   "total_bytes": 27197440
+  },
+  "A_body_trgm_index_bytes": 655360
+ },
+ "b_trgm_build_s": 4.9573124998714775,
+ "b_plan_uses_trgm": {
+  "rare": true,
+  "common": true
+ },
+ "a_body_trgm_build_s": 1.3023624001070857,
+ "a_plan_uses_trgm": {
+  "rare": false,
+  "common": false
+ }
+}

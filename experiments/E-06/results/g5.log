@@ -1,0 +1,24 @@
+neo-ann-k10 100% med 9.1 p95 17.6 rows 10.0 recall 0.822
+neo-ann-k10 10% med 8.2 p95 12.6 rows 0.8 recall 0.078
+neo-ann-k10 1% med 7.5 p95 9.7 rows 0.1 recall 0.008
+neo-ann-k10 0.1% med 7.3 p95 9.2 rows 0.0 recall 0.002
+neo-ann-k100 100% med 13.4 p95 17.5 rows 10.0 recall 0.916
+neo-ann-k100 10% med 12.6 p95 15.7 rows 6.4 recall 0.626
+neo-ann-k100 1% med 12.7 p95 16.3 rows 0.9 recall 0.094
+neo-ann-k100 0.1% med 12.6 p95 14.5 rows 0.2 recall 0.020
+neo-ann-k1000 100% med 47.2 p95 55.3 rows 10.0 recall 0.916
+neo-ann-k1000 10% med 45.9 p95 51.4 rows 10.0 recall 0.954
+neo-ann-k1000 1% med 45.1 p95 50.8 rows 4.7 recall 0.450
+neo-ann-k1000 0.1% med 44.5 p95 51.0 rows 0.2 recall 0.020
+neo-exact 100% med 1510.4 p95 1887.3 rows 10.0 recall 1.000
+neo-exact 10% med 153.6 p95 156.8 rows 10.0 recall 1.000
+neo-exact 1% med 18.1 p95 20.0 rows 10.0 recall 1.000
+neo-exact 0.1% med 4.5 p95 6.0 rows 10.0 recall 1.000
+hybrid neo4j ids -> pg V3 (ef40) 100% med 117.5 p95 139.0 rows 10.0 recall 0.788
+hybrid neo4j ids -> pg V3 (ef40) 10% med 7.9 p95 9.8 rows 2.9 recall 0.256
+hybrid neo4j ids -> pg V3 (ef40) 1% med 9.2 p95 11.5 rows 10.0 recall 1.000
+hybrid neo4j ids -> pg V3 (ef40) 0.1% med 2.9 p95 3.4 rows 10.0 recall 1.000
+hybrid neo4j ids -> pg V3 (ef40+relaxed) 100% med 108.6 p95 143.7 rows 10.0 recall 0.788
+hybrid neo4j ids -> pg V3 (ef40+relaxed) 10% med 16.8 p95 31.8 rows 10.0 recall 0.872
+hybrid neo4j ids -> pg V3 (ef40+relaxed) 1% med 8.4 p95 10.1 rows 10.0 recall 1.000
+hybrid neo4j ids -> pg V3 (ef40+relaxed) 0.1% med 4.1 p95 5.4 rows 10.0 recall 1.000
